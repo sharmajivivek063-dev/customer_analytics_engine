@@ -137,3 +137,59 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## 📄 License
 
 MIT — free to use, modify, and distribute.
+
+## 📊 Visual Outputs
+
+### RFM Customer Segmentation
+
+
+![RFM Segments](outputs/rfm_segments.png)
+
+
+
+### RFM Scatter Plot
+
+
+![RFM Scatter](outputs/rfm_scatter.png)
+
+
+
+### Cohort Retention Heatmap
+
+
+![Cohort Retention](outputs/cohort_retention.png)
+
+
+
+### Customer Lifetime Value Distribution
+
+
+![CLV Distribution](outputs/clv_distribution.png)
+
+
+
+### Revenue Trend & 90-Day Forecast
+
+
+![Revenue Trend](outputs/revenue_trend.png)
+
+
+
+### Revenue Decomposition
+
+
+![Revenue Decomposition](outputs/revenue_decomposition.png)
+
+
+
+### Product Affinity Matrix
+
+
+![Product Affinity](outputs/product_affinity.png)
+
+
+
+### Top Bundle Recommendations
+
+
+![Top Bundles](outputs/top_bundles.png)
